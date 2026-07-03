@@ -2,7 +2,7 @@
   languages.javascript = {
     enable = true;
     package = pkgs.nodejs_24;
-    pnpm = {
+    npm = {
       enable = true;
       install.enable = true;
     };
